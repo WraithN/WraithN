@@ -55,6 +55,10 @@ The work section holds working demos built from the briefs clients actually brin
 
 [Play Hype Games](https://www.playhypegames.com) is a free browser-game directory with editor notes, checked Roblox codes and open-source port notes. No downloads, no installs. Each game page includes controls, session notes and a cold-fetch test log.
 
+## Check SVG Animation
+
+[Check SVG Animation](https://checksvganimation.com/) is a free online tool that detects, previews and debugs every SMIL, CSS and JavaScript animation inside an SVG file — begin time, duration, repeat count and the exact rule that broke it. It runs 100% client-side, with no upload and no sign-up, alongside a gallery of free animated check mark SVGs and guides on SMIL vs CSS animation and img-tag embedding.
+
 ## What I work on
 
 - AI SaaS architecture and production MVPs — Next.js, Supabase, Stripe
@@ -69,4 +73,5 @@ The work section holds working demos built from the briefs clients actually brin
 - [Play Hype Games author page](https://www.playhypegames.com/author/wangnan)
 - [Browser game load-time index](https://www.playhypegames.com/research/browser-game-load-times)
 - [How we choose the games we list](https://www.playhypegames.com/blog/how-we-choose-games)
+- [Check SVG Animation](https://checksvganimation.com/) — free client-side SVG animation checker
 - [X / Twitter — @nanwang_aitalk](https://x.com/nanwang_aitalk)
